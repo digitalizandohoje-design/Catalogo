@@ -37,10 +37,10 @@ details{border-bottom:1px solid var(--blush);padding:1.1rem 0}summary{cursor:poi
 <details><summary>Pode ficar ao ar livre?</summary><p>Corda, tricô e fibra são indicados para área externa. No tricô náutico, recomendamos de 2 a 3 horas de sol por dia. Peças de madeira ficam melhor em área coberta.</p></details>
 <details><summary>Como limpar?</summary><p>Use água e sabão ou detergente neutro, sem produtos químicos. O vendedor orienta conforme o material.</p></details></section>
 <section class="w end"><h2>Vamos montar o seu espaço?</h2><p>Envie uma foto do ambiente e diga qual peça você gostou.</p><br><a class="btn fill wa" data-m="Olá! Quero um orçamento para meu espaço.">Pedir orçamento</a></section></main>
-<footer>Calyu Mobile, móveis de fibra sintética e corda náutica<br><a href="https://www.instagram.com/calyumobile_/" target="_blank" rel="noopener">@calyumobile_ no Instagram</a></footer>
+<footer>Calyu Mobile, móveis de fibra sintética e corda náutica<br><a class="wa" data-m="Olá! Quero falar com um vendedor.">Fale pelo WhatsApp</a></footer>
 <a class="btn wa float" data-m="Olá! Quero falar com um vendedor.">WhatsApp</a>
 <script>
-const WHATSAPP=""; // número do vendedor: 55 + DDD + número, só dígitos
+const WHATSAPP="5512982173338"; // número do vendedor: 55 + DDD + número, só dígitos
 document.querySelectorAll('.wa').forEach(a=>{a.href=WHATSAPP?'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(a.dataset.m):'https://www.instagram.com/calyumobile_/';a.target='_blank';a.rel='noopener'});
 document.querySelectorAll('.f button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f button').forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('article').forEach(c=>c.hidden=b.dataset.f&&c.dataset.c!=b.dataset.f)});
 </script></body></html>
